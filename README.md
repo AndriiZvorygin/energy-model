@@ -1,3 +1,5 @@
+![energy-model](icon.png)
+
 # Energy Model: Oil, Liquidity, Inventory, and the Real Economy
 
 This Canadian-centred project explores how financial conditions, energy markets, physical resource constraints, and economic activity interact over time. Global liquidity and oil benchmarks remain upstream inputs, while existing United States evidence is retained as a comparison dataset.
